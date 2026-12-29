@@ -1,6 +1,6 @@
 # Siterah
 
-A minimal online storefront for **Siterah**, a clothing label inspired by the meaning of its name: *stars*. The site uses a black-and-ivory visual palette and presents the brand's current hoodie and T-shirt collection.
+A minimal online storefront for **Siterah**, a clothing label inspired by the meaning of its name: *stars*. The site uses a black-and-ivory visual palette and presents the brand's current hoodie and T-shirt collection. it's made by kavi
 
 ## Overview
 
@@ -8,8 +8,8 @@ Siterah is currently operating in Pakistan. Customers can browse the available p
 
 ### Current products
 
-- **Insha Ji Hoodie** — black hoodie with Urdu lettering across the chest and roses climbing the sleeve.
-- **Siterah Limited Edition T-Shirt** — available in black and white, featuring a brushstroke star on the back and the line “If it’s meant to be it’ll be”.
+- **Insha Ji Hoodie** - black hoodie with Urdu lettering across the chest and roses climbing the sleeve.
+- **Siterah Limited Edition T-Shirt** - available in black and white, featuring a brushstroke star on the back and the line “If it’s meant to be it’ll be”.
 
 ### Store features
 
