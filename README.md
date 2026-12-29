@@ -1,2 +1,0 @@
-# Siterah
-siterah store
